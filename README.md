@@ -1,2 +1,5 @@
-# aegisops-test-delete-me
-Test repo - safe to delete
+# Test Repo
+
+This is a test repo created by AegisOps DevOps Agent.
+
+Safe to delete.
